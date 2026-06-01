@@ -1,0 +1,440 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:30px;
+
+background:linear-gradient(
+-45deg,
+#667eea,
+#764ba2,
+#ff6b6b,
+#feca57
+);
+
+background-size:400% 400%;
+
+animation:gradientBG 12s ease infinite;
+
+overflow-x:hidden;
+}
+
+/* Animated Gradient */
+
+@keyframes gradientBG{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* Glass Container */
+
+.container{
+
+width:100%;
+max-width:700px;
+
+padding:30px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.2);
+
+box-shadow:
+0 8px 32px rgba(0,0,0,.2);
+
+text-align:center;
+
+position:relative;
+z-index:10;
+}
+
+/* Heading */
+
+.logo h1{
+
+font-size:2.2rem;
+
+color:white;
+
+margin-bottom:10px;
+
+text-shadow:
+0 0 10px rgba(255,255,255,.5);
+}
+
+.logo p{
+
+color:white;
+
+opacity:.9;
+
+margin-bottom:20px;
+}
+
+/* Inputs */
+
+input,
+select{
+
+width:100%;
+
+padding:14px;
+
+margin:10px 0;
+
+border:none;
+
+outline:none;
+
+border-radius:12px;
+
+font-size:15px;
+}
+
+/* Buttons */
+
+.buttons,
+.quick-buttons{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:10px;
+
+margin-top:15px;
+}
+
+button{
+
+border:none;
+
+padding:12px 18px;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-weight:600;
+
+color:white;
+
+background:linear-gradient(
+45deg,
+#ff6b6b,
+#6c5ce7
+);
+
+transition:.4s;
+}
+
+button:hover{
+
+transform:
+translateY(-4px)
+scale(1.05);
+
+box-shadow:
+0 8px 20px rgba(0,0,0,.2);
+}
+
+/* Titles */
+
+.section-title,
+h2{
+
+color:white;
+
+margin-top:25px;
+margin-bottom:15px;
+}
+
+/* QR Area */
+
+#qrcode{
+
+margin-top:25px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+#qrcode img{
+
+padding:10px;
+
+background:white;
+
+border-radius:15px;
+
+animation:zoomIn .5s ease;
+}
+
+@keyframes zoomIn{
+
+from{
+
+transform:scale(.5);
+opacity:0;
+}
+
+to{
+
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+/* Scanner */
+
+#reader{
+
+margin-top:20px;
+
+border-radius:15px;
+
+overflow:hidden;
+}
+
+#historyList li{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:10px;
+
+background:rgba(255,255,255,.15);
+
+padding:12px;
+
+border-radius:12px;
+
+margin-bottom:10px;
+
+color:white;
+
+transition:.3s;
+
+overflow:hidden;
+}
+
+#historyList li span{
+
+flex:1;
+
+white-space:nowrap;
+
+overflow:hidden;
+
+text-overflow:ellipsis;
+
+word-break:normal;
+}
+
+#historyList li button{
+
+width:auto;
+
+min-width:50px;
+
+padding:8px 12px;
+}
+
+#historyList li:hover{
+
+background:
+rgba(255,255,255,.25);
+}
+
+.clear-history{
+
+margin-bottom:15px;
+}
+
+/* Footer */
+
+footer{
+
+margin-top:30px;
+}
+
+footer p{
+
+color:white;
+}
+
+footer a{
+
+color:#fff;
+
+font-weight:bold;
+
+text-decoration:none;
+
+transition:.3s;
+}
+
+footer a:hover{
+
+text-shadow:
+0 0 10px white;
+}
+
+/* Floating Animation */
+
+.floating{
+
+position:fixed;
+
+width:20px;
+height:20px;
+
+border-radius:50%;
+
+background:white;
+
+opacity:.25;
+
+animation:float 12s linear infinite;
+}
+
+.floating:nth-child(1){
+left:10%;
+animation-duration:10s;
+}
+
+.floating:nth-child(2){
+left:25%;
+animation-duration:12s;
+}
+
+.floating:nth-child(3){
+left:45%;
+animation-duration:15s;
+}
+
+.floating:nth-child(4){
+left:65%;
+animation-duration:18s;
+}
+
+.floating:nth-child(5){
+left:80%;
+animation-duration:11s;
+}
+
+.floating:nth-child(6){
+left:90%;
+animation-duration:14s;
+}
+
+@keyframes float{
+
+0%{
+
+transform:
+translateY(100vh)
+scale(0);
+
+opacity:0;
+}
+
+20%{
+opacity:.3;
+}
+
+100%{
+
+transform:
+translateY(-100px)
+scale(1.5);
+
+opacity:0;
+}
+
+}
+
+/* Dark Mode */
+
+.dark{
+
+background:#111;
+}
+
+.dark .container{
+
+background:#222;
+}
+
+.dark input,
+.dark select{
+
+background:#333;
+
+color:white;
+}
+
+.dark #historyList li{
+
+background:#333;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.container{
+
+padding:20px;
+}
+
+.logo h1{
+
+font-size:1.8rem;
+}
+
+button{
+
+width:100%;
+}
+
+.buttons,
+.quick-buttons{
+
+flex-direction:column;
+}
+
+}

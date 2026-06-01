@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QR Generator Pro Ultimate</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+</head>
+
+<body>
+
+<!-- Floating Animation -->
+
+<div class="floating"></div>
+<div class="floating"></div>
+<div class="floating"></div>
+<div class="floating"></div>
+<div class="floating"></div>
+<div class="floating"></div>
+
+<!-- Main Container -->
+
+<div class="container">
+
+<div class="logo">
+
+<h1><b>QR Generator Pro</b></h1>
+
+<p>Create & Scan QR Codes Instantly</p>
+
+</div>
+
+<!-- Input -->
+
+<input
+type="text"
+id="text"
+placeholder="Enter Text, URL, Gmail, WhatsApp Link">
+
+<!-- QR Size -->
+
+<select id="size">
+
+<option value="150">Small QR</option>
+
+<option value="250" selected>
+Medium QR
+</option>
+
+<option value="350">
+Large QR
+</option>
+
+</select>
+
+<!-- File Upload -->
+
+<input
+type="file"
+id="fileInput">
+
+<!-- Buttons -->
+
+<div class="buttons">
+
+<button onclick="generateQR()">
+⚡ Generate QR
+</button>
+
+<button onclick="generateFileQR()">
+📁 File QR
+</button>
+
+<button onclick="downloadQR()">
+⬇ Download
+</button>
+
+<button onclick="copyText()">
+📋 Copy
+</button>
+
+<button onclick="clearQR()">
+🗑 Clear
+</button>
+
+<button onclick="toggleDark()">
+🌙 Dark Mode
+</button>
+
+</div>
+
+<!-- Quick QR Buttons -->
+
+<h3 class="section-title">
+🚀 Quick QR Types
+</h3>
+
+<div class="quick-buttons">
+
+<button onclick="createWhatsappQR()">
+📱 WhatsApp
+</button>
+
+<button onclick="createEmailQR()">
+📧 Gmail
+</button>
+
+<button onclick="createWebsiteQR()">
+🌐 Website
+</button>
+
+</div>
+
+<!-- QR Display -->
+
+<div id="qrcode"></div>
+
+<!-- Scanner -->
+
+<div class="scanner-section">
+
+<h2>
+📷 QR Scanner
+</h2>
+
+<button onclick="startScanner()">
+📸 Start Scanner
+</button>
+
+<div id="reader"></div>
+
+</div>
+
+<!-- History -->
+
+<div class="history-section">
+
+<h2>
+🕒 QR History
+</h2>
+
+<button
+class="clear-history"
+onclick="clearHistory()">
+
+🗑 Clear All History
+
+</button>
+
+<ul id="historyList"></ul>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<div class="footer-content">
+
+<p>
+
+Developed By ❤️
+
+<a
+href="https://sabitha200603.github.io/Sabitha-Sankar-Portfolio/"
+target="_blank">
+
+Sabitha Sankar
+
+</a>
+
+</p>
+
+</div>
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
